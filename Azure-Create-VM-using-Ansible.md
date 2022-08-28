@@ -1,4 +1,4 @@
-Welcome to the Ansible- wiki!
+Azure  Create VM using Ansible Playbook
 <pre>
 
 
